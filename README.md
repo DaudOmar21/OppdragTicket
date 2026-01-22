@@ -22,5 +22,4 @@ Systemet hjelper et IT-firma med å:
 Prosjektet bruker to tabeller:
 - users (id, brukernavn, passord, rolle)
 - tickets (id, bruker_id, tittel, beskrivelse, status, behandler_id)
-## ▶️ Slik kjører du prosjektet
-1. Klon repository:
+
