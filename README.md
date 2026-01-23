@@ -23,3 +23,4 @@ Prosjektet bruker to tabeller:
 - users (id, brukernavn, passord, rolle)
 - tickets (id, bruker_id, tittel, beskrivelse, status, behandler_id)
 
+
